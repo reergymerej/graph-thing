@@ -24,3 +24,18 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.Graph {
+  position: relative;
+  border: 1px solid salmon;
+}
+
+.Point {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  margin-left: -0.5rem;
+  margin-top: -0.5rem;
+  background: #09f;
+  border-radius: 1rem;
+}
